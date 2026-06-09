@@ -1,0 +1,66 @@
+﻿<style>
+    .language-selector {
+        position: relative;
+        display: inline-block;
+    }
+
+    .language-button {
+        background: white;
+        border: 1px solid #ccc;
+        padding: 8px 12px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    .language-dropdown {
+        display: none;
+        position: absolute;
+        top: 110%;
+        left: 0;
+        background-color: white;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        z-index: 999;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 140px;
+    }
+
+        .language-dropdown a {
+            display: flex;
+            align-items: center;
+            padding: 8px 10px;
+            text-decoration: none;
+            color: black;
+        }
+
+            .language-dropdown a:hover {
+                background-color: #f0f0f0;
+            }
+
+        .language-dropdown img {
+            width: 24px;
+            height: 16px;
+            margin-right: 8px;
+        }
+</style>
+
+<div class="language-selector">
+    <div class="language-button" onclick="toggleLanguageMenu()">🌐 Ngôn ngữ</div>
+    <div class="language-dropdown" id="langMenu">
+        <a href="?lang=vi"><img src="/images/products/vn.png" alt="VN"> Tiếng Việt</a>
+        <a href="?lang=en"><img src="/images/products/gb.png" alt="EN"> English</a>
+    </div>
+</div>
+
+<script>
+    function toggleLanguageMenu() {
+        var menu = document.getElementById("langMenu");
+        menu.style.display = menu.style.display === "block" ? "none" : "block";
+    }
+
+    window.onclick = function (event) {
+        if (!event.target.closest('.language-selector')) {
+            document.getElementById("langMenu").style.display = "none";
+        }
+    }
+</script>

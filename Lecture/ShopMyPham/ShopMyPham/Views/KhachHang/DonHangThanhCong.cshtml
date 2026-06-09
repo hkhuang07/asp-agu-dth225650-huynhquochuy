@@ -1,0 +1,15 @@
+﻿@model ShopMyPham.Models.HoaDon
+
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+}
+
+<h2>✅ Đặt hàng thành công!</h2>
+
+<div class="alert alert-success">
+    <p>Mã đơn hàng: <strong>@Model.MaHD</strong></p>
+    <p>Tổng tiền: <strong>@Model.TongTien?.ToString("N0") đ</strong></p>
+    <p>Chúng tôi sẽ liên hệ bạn sớm nhất để xác nhận đơn hàng.</p>
+</div>
+
+<a asp-action="Index" class="btn btn-primary">Quay lại sản phẩm</a>

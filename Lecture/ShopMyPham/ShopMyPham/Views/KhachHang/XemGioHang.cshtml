@@ -1,0 +1,67 @@
+﻿@model List<ShopMyPham.Models.GioHang>
+
+@{
+    ViewData["Title"] = "Giỏ hàng của bạn";
+    int stt = 1;
+    int tongTien = 0;
+}
+
+<h2>Giỏ hàng của bạn</h2>
+
+@if (Model.Count == 0)
+{
+    <div class="alert alert-warning">Giỏ hàng rỗng!</div>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead class="table-info">
+            <tr>
+                <th>STT</th>
+                <th>Sản phẩm</th>
+                <th>Giá bán</th>
+                <th>Số lượng</th>
+                <th>Thành tiền</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                int thanhTien = item.MatHang.GiaBan * item.SoLuong;
+                tongTien += thanhTien;
+                <tr>
+                    <td>@(stt++)</td>
+                    <td>
+                        <img src="~/images/products/@item.MatHang.Hinh" width="60" class="me-2" />
+                        <strong>@item.MatHang.Ten</strong>
+                    </td>
+                    <td>@item.MatHang.GiaBan.ToString("N0") đ</td>
+                    <td>
+                        <form asp-action="CapNhatSoLuong" asp-controller="KhachHang" method="post" class="d-flex">
+                            <input type="hidden" name="id" value="@item.MatHang.MaMH" />
+                            <input type="number" name="soLuong" value="@item.SoLuong" min="1" class="form-control w-50 me-2" />
+                            <button type="submit" class="btn btn-sm btn-warning">Cập nhật</button>
+                        </form>
+                    </td>
+                    <td>@thanhTien.ToString("N0") đ</td>
+                    <td>
+                        <a asp-action="XoaKhoiGio" asp-controller="KhachHang" asp-route-id="@item.MatHang.MaMH" class="btn btn-sm btn-danger">
+                            Xóa
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4" class="text-end"><strong>Tổng tiền:</strong></td>
+                <td colspan="2"><strong class="text-danger">@tongTien.ToString("N0") đ</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <div class="text-end">
+        <a asp-action="CheckOut" asp-controller="KhachHang" class="btn btn-success">Tiến hành đặt hàng</a>
+    </div>
+}

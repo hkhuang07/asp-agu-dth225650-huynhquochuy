@@ -1,0 +1,562 @@
+﻿/* ========== TỔNG THỂ ========== */
+html, body {
+    font-size: 14px;
+    background-color: #f5f7fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+   
+
+/* Responsive nhỏ */
+@media (max-width: 576px) {
+    .navbar-brand span {
+        font-size: 1rem;
+    }
+
+    .user-icon {
+        font-size: 1rem;
+    }
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    background-color: #4682B4; /* Steel Blue */
+}
+
+.navbar-ocean {
+    background-color: #4682B4 !important;
+    color: white;
+}
+
+    .navbar-ocean a.nav-link {
+        color: white;
+    }
+
+        .navbar-ocean a.nav-link:hover {
+            color: #f0f8ff; /* Alice Blue nhạt hơn */
+        }
+
+.caydua-icon {
+    height: 30px;
+    width: auto;
+}
+
+/* ========== TÌM KIẾM ========== */
+form.d-flex .form-control {
+    border-radius: 20px 0 0 20px;
+    border: none;
+}
+
+form.d-flex .btn {
+    border-radius: 0 20px 20px 0;
+    background-color: white;
+    color: #4682B4;
+}
+
+    form.d-flex .btn:hover {
+        background-color: #e0f7ff;
+    }
+
+/* ========== GIỎ HÀNG ========== */
+.btn-cart {
+    position: relative;
+    padding-right: 2rem;
+    color: white;
+    font-weight: 500;
+}
+
+    .btn-cart .badge {
+        position: absolute;
+        top: -5px;
+        right: 0;
+        background-color: #ff4d4f;
+        font-size: 0.75rem;
+        padding: 2px 6px;
+        border-radius: 999px;
+    }
+
+/* ========== ICON NGƯỜI DÙNG ========== */
+.user-icon {
+    color: white;
+    font-size: 1.25rem;
+}
+
+/* ========== CARD SẢN PHẨM ========== */
+.product-card-custom {
+    height: 430px;
+    width: 100%;
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    border: 1px solid #eaeaea;
+}
+
+    .product-card-custom:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 16px 30px rgba(0, 0, 0, 0.1);
+    }
+
+/* ========== ẢNH SẢN PHẨM ========== */
+.card-img-top {
+    height: 160px;
+    width: 100%;
+    object-fit: contain;
+    padding: 0.75rem;
+    background-color: #fafafa;
+    border-bottom: 1px solid #eee;
+}
+
+/* ========== BADGE GIẢM GIÁ ========== */
+.badge-giamgia {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #ff4d4f;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 999px;
+    z-index: 2;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== CARD BODY ========== */
+.card-body {
+    flex: 1;
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 0.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 42px;
+    line-height: 1.3;
+}
+
+/* ========== GIÁ ========== */
+.product-price {
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #e63946;
+}
+
+.product-old-price {
+    font-size: 0.9rem;
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 6px;
+}
+
+/* ========== ĐÁNH GIÁ - BÁN CHẠY ========== */
+.rating-sold {
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
+    color: #666;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.text-warning i {
+    color: #ffc107;
+    margin: 0 1px;
+}
+
+.sold-count {
+    color: #888;
+}
+
+/* ========== NÚT MUA ========== */
+.btn-primary {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-weight: 600;
+    background-color: #4682B4;
+    border: none;
+    color: white;
+    margin-top: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+    .btn-primary i {
+        margin-right: 6px;
+    }
+
+    .btn-primary:hover {
+        background-color: #36648B; /* Tông đậm hơn Steel Blue */
+    }
+
+/* ========== CĂN GIỮA GRID ========== */
+.row-cols-1 .col,
+.row-cols-sm-2 .col,
+.row-cols-md-3 .col,
+.row-cols-lg-4 .col {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin-bottom: 2rem;
+}
+
+/* ========== FOOTER ========== */
+.footer-ocean {
+    background-color: #4682B4;
+    color: white;
+    padding: 2rem 0;
+}
+
+    .footer-ocean a {
+        color: white;
+        text-decoration: none;
+    }
+
+        .footer-ocean a:hover {
+            text-decoration: underline;
+        }
+
+/* ========== BADGE OCEAN TÊN THƯƠNG HIỆU ========== */
+.badge-ocean-a {
+    background-color: #5A9BD5;
+    color: white;
+}
+
+.badge-ocean-b {
+    background-color: #4682B4;
+    color: white;
+}
+
+.badge-ocean-c {
+    background-color: #36648B;
+    color: white;
+}
+/* ========== TỔNG THỂ ========== */
+html, body {
+    font-size: 14px;
+    background-color: #f5f7fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Responsive nhỏ */
+@media (max-width: 576px) {
+    .navbar-brand span {
+        font-size: 1rem;
+    }
+
+    .user-icon {
+        font-size: 1rem;
+    }
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    background-color: #4682B4; /* Steel Blue */
+}
+
+.navbar-ocean {
+    background-color: #4682B4 !important;
+    color: white;
+}
+
+    .navbar-ocean a.nav-link {
+        color: white;
+    }
+
+        .navbar-ocean a.nav-link:hover {
+            color: #f0f8ff; /* Alice Blue nhạt hơn */
+        }
+
+.caydua-icon {
+    height: 30px;
+    width: auto;
+}
+
+/* ========== TÌM KIẾM ========== */
+form.d-flex .form-control {
+    border-radius: 20px 0 0 20px;
+    border: none;
+}
+
+form.d-flex .btn {
+    border-radius: 0 20px 20px 0;
+    background-color: white;
+    color: #4682B4;
+}
+
+    form.d-flex .btn:hover {
+        background-color: #e0f7ff;
+    }
+
+/* ========== GIỎ HÀNG ========== */
+.btn-cart {
+    position: relative;
+    padding-right: 2rem;
+    color: white;
+    font-weight: 500;
+}
+
+    .btn-cart .badge {
+        position: absolute;
+        top: -5px;
+        right: 0;
+        background-color: #ff4d4f;
+        font-size: 0.75rem;
+        padding: 2px 6px;
+        border-radius: 999px;
+    }
+
+/* ========== ICON NGƯỜI DÙNG ========== */
+nav .dropdown a.user-icon-dropdown {
+    font-size: 10rem;
+    color: white !important;
+}
+
+    nav .dropdown a.user-icon-dropdown:hover {
+        color: #f0f8ff !important;
+    }/* ========== CARD SẢN PHẨM ========== */
+.product-card-custom {
+    height: 430px;
+    width: 100%;
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    border: 1px solid #eaeaea;
+}
+
+    .product-card-custom:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 16px 30px rgba(0, 0, 0, 0.1);
+    }
+
+/* ========== ẢNH SẢN PHẨM ========== */
+.card-img-top {
+    height: 160px;
+    width: 100%;
+    object-fit: contain;
+    padding: 0.75rem;
+    background-color: #fafafa;
+    border-bottom: 1px solid #eee;
+}
+
+/* ========== BADGE GIẢM GIÁ ========== */
+.badge-giamgia {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #ff4d4f;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 999px;
+    z-index: 2;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== CARD BODY ========== */
+.card-body {
+    flex: 1;
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 0.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 42px;
+    line-height: 1.3;
+}
+
+/* ========== GIÁ ========== */
+.product-price {
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #e63946;
+}
+
+.product-old-price {
+    font-size: 0.9rem;
+    text-decoration: line-through;
+    color: #999;
+    margin-right: 6px;
+}
+
+/* ========== ĐÁNH GIÁ - BÁN CHẠY ========== */
+.rating-sold {
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
+    color: #666;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.text-warning i {
+    color: #ffc107;
+    margin: 0 1px;
+}
+
+.sold-count {
+    color: #888;
+}
+
+/* ========== NÚT MUA ========== */
+.btn-primary {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    font-weight: 600;
+    background-color: #4682B4;
+    border: none;
+    color: white;
+    margin-top: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+    .btn-primary i {
+        margin-right: 6px;
+    }
+
+    .btn-primary:hover {
+        background-color: #36648B; /* Tông đậm hơn Steel Blue */
+    }
+
+/* ========== CĂN GIỮA GRID ========== */
+.row-cols-1 .col,
+.row-cols-sm-2 .col,
+.row-cols-md-3 .col,
+.row-cols-lg-4 .col {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin-bottom: 2rem;
+}
+
+/* ========== FOOTER ========== */
+.footer-ocean {
+    background-color: #4682B4;
+    color: white;
+    padding: 2rem 0;
+}
+
+    .footer-ocean a {
+        color: white;
+        text-decoration: none;
+    }
+
+        .footer-ocean a:hover {
+            text-decoration: underline;
+        }
+
+/* ========== BADGE OCEAN TÊN THƯƠNG HIỆU ========== */
+.badge-ocean-a {
+    background-color: #5A9BD5;
+    color: white;
+}
+
+.badge-ocean-b {
+    background-color: #4682B4;
+    color: white;
+}
+
+.badge-ocean-c {
+    background-color: #36648B;
+    color: white;
+}
+.navbar-ocean a.nav-link:focus,
+.navbar-ocean a.nav-link:active,
+.footer-ocean a:focus,
+.footer-ocean a:active {
+    text-decoration: underline;
+}
+
+.nav-link i {
+    line-height: 1;
+    vertical-align: middle;
+}
+
+<style >
+.btn-bh {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-bh:hover {
+    background-color: #0056b3;
+}
+
+<style >
+.alert-warning {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+<style >
+.banner-container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.banner-img {
+    max-height: 80px; /* tùy chỉnh chiều cao banner */
+}
+
+.language-selector {
+    margin-left: auto;
+}
+
+</style >
+

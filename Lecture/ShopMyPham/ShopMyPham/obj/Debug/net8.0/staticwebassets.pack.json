@@ -1,0 +1,405 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\ShopMyPham.bundle.scp.css",
+      "PackagePath": "staticwebassets\\ShopMyPham.aer0vgj0hp.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\1million.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\1million.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\axe_dark.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\axe_dark.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\banner1.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\banner1.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\bvlgari_man.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\bvlgari_man.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\byvilain.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\byvilain.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\caydua.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\caydua.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\chanel_bleu.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\chanel_bleu.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\ckone.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\ckone.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\clear_men.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\clear_men.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\dior_sauvage.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\dior_sauvage.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\garnier_men.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\garnier_men.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\gatsby.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\gatsby.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\gb.png",
+      "PackagePath": "staticwebassets\\images\\products\\gb.png"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\gillette_cream.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\gillette_cream.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\hns_men.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\hns_men.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\loreal_homme.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\loreal_homme.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\mach3.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\mach3.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\nivea_men_lip.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\nivea_men_lip.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\niveamen.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\niveamen.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\oldspice.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\oldspice.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\oxy_perfect.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\oxy_perfect.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\oxy_total.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\oxy_total.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\philips_shaver.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\philips_shaver.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\romano_gel.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\romano_gel.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\romano_gentleman.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\romano_gentleman.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\romano_vip.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\romano_vip.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\schwarzkopf.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\schwarzkopf.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\tigi.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\tigi.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\vaseline_men.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\vaseline_men.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\versace_eros.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\versace_eros.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\vn.png",
+      "PackagePath": "staticwebassets\\images\\products\\vn.png"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\wilkinson.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\wilkinson.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\xmen_active.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\xmen_active.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\images\\products\\xmen_wood.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\xmen_wood.jpg"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Công Nghệ Wed (Thầy Nam)\\ShopMyPham\\ShopMyPham\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ShopMyPham.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ShopMyPham.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ShopMyPham.props",
+      "PackagePath": "build\\ShopMyPham.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ShopMyPham.props",
+      "PackagePath": "buildMultiTargeting\\ShopMyPham.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ShopMyPham.props",
+      "PackagePath": "buildTransitive\\ShopMyPham.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

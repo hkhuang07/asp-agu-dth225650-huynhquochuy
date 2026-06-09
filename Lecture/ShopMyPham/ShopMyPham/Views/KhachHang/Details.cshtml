@@ -1,0 +1,46 @@
+﻿@model ShopMyPham.Models.KhachHang
+
+@{
+    ViewData["Title"] = "Chi tiết khách hàng";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div>
+    <h4>Thông tin khách hàng</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">
+            Họ tên
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Ten)
+        </dd>
+
+        <dt class="col-sm-3">
+            Số điện thoại
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.DienThoai)
+        </dd>
+
+        <dt class="col-sm-3">
+            Email
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+
+        <dt class="col-sm-3">
+            Mật khẩu
+        </dt>
+        <dd class="col-sm-9">
+            ******** <!-- Không nên hiển thị mật khẩu thực -->
+        </dd>
+    </dl>
+</div>
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.MaKH" class="btn btn-warning">Sửa</a>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Quay lại danh sách</a>
+</div>

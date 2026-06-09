@@ -1,0 +1,77 @@
+﻿@model List<ShopMyPham.Models.GioHang>
+
+@{
+    ViewData["Title"] = "Thanh toán";
+    int stt = 1;
+    int tongTien = 0;
+}
+
+<h2 class="text-info">Thông tin thanh toán</h2>
+
+<p>Vui lòng điền đầy đủ thông tin để chúng tôi xử lý đơn hàng:</p>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="CreateBill" method="post">
+            <div class="mb-3">
+                <label class="form-label">Họ tên</label>
+                <input name="hoten" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input name="email" class="form-control" type="email" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Điện thoại</label>
+                <input name="dienthoai" class="form-control" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Địa chỉ</label>
+                <textarea name="diachi" class="form-control" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Xác nhận đơn hàng</button>
+        </form>
+    </div>
+
+    <div class="col-md-6">
+        <h4 class="text-info">Sản phẩm trong giỏ</h4>
+        @if (Model.Count == 0)
+        {
+            <p class="text-danger">Giỏ hàng rỗng!</p>
+        }
+        else
+        {
+            <table class="table">
+                <thead class="table-light">
+                    <tr>
+                        <th>STT</th>
+                        <th>Sản phẩm</th>
+                        <th>Giá</th>
+                        <th>Số lượng</th>
+                        <th>Thành tiền</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        var thanhTien = item.MatHang.GiaBan * item.SoLuong;
+                        tongTien += thanhTien;
+                        <tr>
+                            <td>@(stt++)</td>
+                            <td>@item.MatHang.Ten</td>
+                            <td>@item.MatHang.GiaBan.ToString("N0") đ</td>
+                            <td>@item.SoLuong</td>
+                            <td>@thanhTien.ToString("N0") đ</td>
+                        </tr>
+                    }
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4" class="text-end"><strong>Tổng tiền:</strong></td>
+                        <td><strong class="text-danger">@tongTien.ToString("N0") đ</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        }
+    </div>
+</div>

@@ -1,0 +1,54 @@
+﻿@model ShopMyPham.Models.KhachHang
+
+@{
+    ViewData["Title"] = "Đăng ký khách hàng";
+}
+
+<h2>@ViewData["Title"]</h2>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label asp-for="Ten" class="form-label">Họ tên</label>
+                <input asp-for="Ten" class="form-control" placeholder="Nhập họ tên" />
+                <span asp-validation-for="Ten" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DienThoai" class="form-label">Số điện thoại</label>
+                <input asp-for="DienThoai" class="form-control" placeholder="Nhập số điện thoại" />
+                <span asp-validation-for="DienThoai" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label">Email</label>
+                <input asp-for="Email" class="form-control" type="email" placeholder="Nhập email" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="MatKhau" class="form-label">Mật khẩu</label>
+                <input asp-for="MatKhau" class="form-control" type="password" placeholder="Mật khẩu" />
+                <span asp-validation-for="MatKhau" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Đăng ký" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">← Quay lại danh sách</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

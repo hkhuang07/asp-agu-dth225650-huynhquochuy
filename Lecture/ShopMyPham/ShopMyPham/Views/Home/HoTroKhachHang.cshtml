@@ -1,0 +1,285 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hỗ trợ khách hàng</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #d32455;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 1.8rem;
+            font-weight: 600;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .search-bar {
+            margin: 25px auto;
+            max-width: 700px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+            .search-bar input[type="text"] {
+                flex: 1;
+                padding: 12px;
+                font-size: 1rem;
+                border: 1px solid #ddd;
+                border-radius: 25px 0 0 25px;
+                outline: none;
+                transition: border-color 0.3s ease;
+            }
+
+                .search-bar input[type="text"]:focus {
+                    border-color: #d32455;
+                }
+
+            .search-bar button {
+                padding: 12px 25px;
+                border: none;
+                background-color: #d32455;
+                color: white;
+                cursor: pointer;
+                font-weight: 600;
+                border-radius: 0 25px 25px 0;
+                transition: background-color 0.3s ease, transform 0.2s ease;
+            }
+
+                .search-bar button:hover {
+                    background-color: #a01f41;
+                    transform: translateY(-2px);
+                }
+
+        .support-items {
+            max-width: 1000px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            justify-content: center;
+            padding: 0 15px;
+        }
+
+        .support-item {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: 500;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+            .support-item:hover {
+                background-color: #fce3e9;
+                color: #d32455;
+                transform: translateY(-5px);
+            }
+
+        .faq-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+            .faq-section h2 {
+                text-align: center;
+                color: #d32455;
+                margin-bottom: 25px;
+                font-size: 1.8rem;
+            }
+
+        .faq-item {
+            border-bottom: 1px solid #eee;
+            padding: 15px 0;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            cursor: pointer;
+            position: relative;
+            padding-right: 25px;
+            font-size: 1.1rem;
+        }
+
+            .faq-question::after {
+                content: '+';
+                position: absolute;
+                right: 0;
+                transition: transform 0.3s ease;
+            }
+
+            .faq-question.active::after {
+                content: '-';
+                transform: rotate(180deg);
+            }
+
+        .faq-answer {
+            margin-top: 10px;
+            color: #666;
+            display: none;
+            padding-left: 20px;
+        }
+
+        .info-support {
+            max-width: 1000px;
+            margin: 40px auto 60px;
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+            .info-support h3 {
+                color: #d32455;
+                margin-bottom: 20px;
+                font-size: 1.6rem;
+            }
+
+            .info-support ul {
+                list-style: none;
+                padding-left: 0;
+            }
+
+                .info-support ul li {
+                    margin-bottom: 12px;
+                }
+
+                    .info-support ul li a {
+                        text-decoration: none;
+                        color: #333;
+                        transition: color 0.3s ease;
+                    }
+
+                        .info-support ul li a:hover {
+                            color: #d32455;
+                        }
+
+        nav, .navbar, #navbar {
+            display: none !important;
+        }
+
+        body [style*="background-color: #d32455"]:not(header) {
+            display: none !important;
+        }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(q => {
+                q.addEventListener('click', () => {
+                    const answer = q.nextElementSibling;
+                    const isActive = q.classList.contains('active');
+                    if (answer && answer.classList.contains('faq-answer')) {
+                        answer.style.display = isActive ? 'none' : 'block';
+                        q.classList.toggle('active', !isActive);
+                    }
+                });
+            });
+        });
+    </script>
+</head>
+<body>
+    <header>Xin chào! Chúng tôi có thể giúp gì cho bạn?</header>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Nhập từ khóa để tìm sản phẩm, thương hiệu bạn mong muốn..." />
+        <button>Tìm kiếm</button>
+    </div>
+
+    <section class="support-items">
+        <div class="support-item">1800 6324 (Miễn phí)</div>
+        <div class="support-item">Chat</div>
+        <div class="support-item">Tài khoản</div>
+        <div class="support-item">Đặt hàng</div>
+        <div class="support-item">Quy cách đóng gói</div>
+        <div class="support-item">Vận chuyển 2H</div>
+        <div class="support-item">Phí vận chuyển</div>
+        <div class="support-item">Chính sách bảo hành Havatek</div>
+        <div class="support-item">Đổi trả, hoàn tiền</div>
+        <div class="support-item">Dịch vụ SPA</div>
+        <div class="support-item">Tuyển dụng</div>
+    </section>
+
+    <section class="faq-section">
+        <h2>Câu hỏi thường gặp</h2>
+
+        <div class="faq-item">
+            <div class="faq-question">Đăng ký thành viên Hasaki như thế nào?</div>
+            <div class="faq-answer">Bạn có thể đăng ký thành viên tại website hoặc app Hasaki bằng cách điền thông tin cá nhân và xác nhận email.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Có cần đặt lịch trước khi đến spa hay không?</div>
+            <div class="faq-answer">Bạn nên đặt lịch trước để được phục vụ tốt nhất, tránh chờ đợi.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Tại sao tôi không thể đăng nhập vào tài khoản của tôi?</div>
+            <div class="faq-answer">Vui lòng kiểm tra lại mật khẩu, email và thử đặt lại mật khẩu nếu quên.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Đặt dịch vụ như thế nào?</div>
+            <div class="faq-answer">Bạn có thể đặt dịch vụ qua website hoặc gọi hotline hỗ trợ.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Tôi có thể sử dụng chung tài khoản với người khác không?</div>
+            <div class="faq-answer">Mỗi tài khoản nên được sử dụng riêng để bảo mật thông tin cá nhân.</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Khám da tại spa Hasaki có tốn phí hay không?</div>
+            <div class="faq-answer">Khám da tại spa thường được miễn phí trong các chương trình khuyến mãi hoặc theo quy định của spa.</div>
+        </div>
+    </section>
+
+    <section class="info-support">
+        <h3>Thông tin hỗ trợ</h3>
+        <ul>
+            <li><a href="#">Giới thiệu Hasaki</a></li>
+            <li><a href="#">Liên hệ</a></li>
+            <li><a href="#">Hệ thống cửa hàng Hasaki trên toàn quốc</a></li>
+            <li><a href="#">Các kênh chính thức của Hasaki</a></li>
+            <li><a href="#">Hướng dẫn đặt hàng</a></li>
+            <li><a href="#">Hướng dẫn đặt hàng 2H</a></li>
+            <li><a href="#">Phương thức thanh toán</a></li>
+            <li><a href="#">Chính sách vận chuyển giao nhận</a></li>
+            <li><a href="#">Chương trình tích điểm</a></li>
+            <li><a href="#">Hướng dẫn đổi điểm lấy quà</a></li>
+            <li><a href="#">Chương trình quà tặng tri ân khách hàng</a></li>
+            <li><a href="#">Thẻ quà tặng Got It</a></li>
+            <li><a href="#">Phiếu mua hàng Hasaki</a></li>
+            <li><a href="#">Hướng dẫn tải & sử dụng App Hasaki</a></li>
+            <li><a href="#">Điều khoản sử dụng</a></li>
+            <li><a href="#">Chính sách bảo mật</a></li>
+            <li><a href="#">Chính sách Cookie</a></li>
+            <li><a href="#">Chính sách khách hàng Clinic</a></li>
+            <li><a href="#">Quy định giao dịch chung</a></li>
+            <li><a href="#">Cảnh báo gian lận</a></li>
+        </ul>
+    </section>
+</body>
+</html>

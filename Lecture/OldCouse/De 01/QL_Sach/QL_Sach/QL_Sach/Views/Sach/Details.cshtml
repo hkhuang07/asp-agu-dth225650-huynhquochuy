@@ -1,0 +1,64 @@
+﻿@model QL_Sach.Models.Sach
+
+@{
+    ViewData["Title"] = "Chi tiết sách";
+}
+
+<h1>Chi tiết sách</h1>
+
+<hr />
+<dl class="row">
+    <dt class="col-sm-2">
+        @Html.DisplayNameFor(model => model.TenSach)
+    </dt>
+    <dd class="col-sm-10">
+        @Html.DisplayFor(model => model.TenSach)
+    </dd>
+
+    <dt class="col-sm-2">
+        @Html.DisplayNameFor(model => model.GiaBan)
+    </dt>
+    <dd class="col-sm-10">
+        @String.Format("{0:#,##0} đ", Model.GiaBan)
+    </dd>
+
+    <dt class="col-sm-2">
+        @Html.DisplayNameFor(model => model.MoTa)
+    </dt>
+    <dd class="col-sm-10">
+        @Html.DisplayFor(model => model.MoTa)
+    </dd>
+
+    <dt class="col-sm-2">
+        @Html.DisplayNameFor(model => model.NhaXuatBan)
+    </dt>
+    <dd class="col-sm-10">
+        @Html.DisplayFor(model => model.NhaXuatBan)
+    </dd>
+
+    <dt class="col-sm-2">
+        @Html.DisplayName("Thể loại")
+    </dt>
+    <dd class="col-sm-10">
+        @Model.TheLoai?.Ten
+    </dd>
+
+    <dt class="col-sm-2">
+        @Html.DisplayNameFor(model => model.Hinh)
+    </dt>
+    <dd class="col-sm-10">
+        @if (!string.IsNullOrEmpty(Model.Hinh))
+        {
+            <img src="~/images/@Model.Hinh" alt="Hình sách" width="150" />
+        }
+        else
+        {
+            <span>Không có hình</span>
+        }
+    </dd>
+</dl>
+
+<div>
+    <a class="btn btn-warning" asp-action="Edit" asp-route-id="@Model.Id">Chỉnh sửa</a>
+    <a class="btn btn-secondary ms-2" asp-action="Index">Quay lại danh sách</a>
+</div>

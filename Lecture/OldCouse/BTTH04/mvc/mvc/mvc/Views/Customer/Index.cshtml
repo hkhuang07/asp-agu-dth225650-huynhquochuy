@@ -1,0 +1,31 @@
+﻿@model IEnumerable<mvc.Models.Product>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h3 class="text-info text-center">Danh sách sản phẩm</h3>
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-3 d-flex">
+            <div class="card text-center m-3 shadow">
+                <div class="card-header bg-info text-white">
+                    <h5><strong>@Html.DisplayFor(modelItem => item.Manufacturer)</strong></h5>
+                </div>
+                <div class="card-body">
+                    <a asp-action="Details" asp-route-id="@item.Id">                        
+                    <img src="~/images/@Html.DisplayFor(modelItem => item.Image)" style="max-width:100%"/>
+                    </a>
+                    <p>Giá: <span class="text-danger fw-bold">@Html.DisplayFor(modelItem => item.Price)</span></p>
+                </div>
+                <div class="card-footer">
+                    <a asp-action="Details" asp-route-id="@item.Id" class="text-decoration-none">
+                        <strong>@Html.DisplayFor(modelItem => item.Name)</strong>
+                    </a>
+                   </div>
+            </div>
+        </div>
+    }
+</div>
+

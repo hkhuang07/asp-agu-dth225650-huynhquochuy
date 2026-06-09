@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\demo22\\2023\\mvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|d:\\demo22\\2023\\mvc\\mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|solutionrelative:mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|d:\\demo22\\2023\\mvc\\mvc\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|solutionrelative:mvc\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|d:\\demo22\\2023\\mvc\\mvc\\views\\customer\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|solutionrelative:mvc\\views\\customer\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|d:\\demo22\\2023\\mvc\\mvc\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|solutionrelative:mvc\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|d:\\demo22\\2023\\mvc\\mvc\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|solutionrelative:mvc\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|d:\\demo22\\2023\\mvc\\mvc\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|solutionrelative:mvc\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|d:\\demo22\\2023\\mvc\\mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|solutionrelative:mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|d:\\demo22\\2023\\mvc\\mvc\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34C35AB8-902A-4D45-BFBF-C1AE00F8D6D8}|mvc\\mvc.csproj|solutionrelative:mvc\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "mvc\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "mvc\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T16:34:19.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "mvc\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "mvc\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAADIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T16:29:06.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "mvc\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "mvc\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T16:12:32.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\demo22\\2023\\mvc\\mvc\\Program.cs",
+              "RelativeDocumentMoniker": "mvc\\Program.cs",
+              "ToolTip": "D:\\demo22\\2023\\mvc\\mvc\\Program.cs",
+              "RelativeToolTip": "mvc\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-20T03:39:45.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Customer\\Details.cshtml",
+              "RelativeDocumentMoniker": "mvc\\Views\\Customer\\Details.cshtml",
+              "ToolTip": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Customer\\Details.cshtml",
+              "RelativeToolTip": "mvc\\Views\\Customer\\Details.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAC4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-20T03:28:15.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "mvc\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "mvc\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-20T03:21:23.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "mvc\\Views\\Products\\Details.cshtml",
+              "ToolTip": "D:\\demo22\\2023\\mvc\\mvc\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "mvc\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-22T16:29:34.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\demo22\\2023\\mvc\\mvc\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "mvc\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\demo22\\2023\\mvc\\mvc\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "mvc\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-20T03:15:41.029Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

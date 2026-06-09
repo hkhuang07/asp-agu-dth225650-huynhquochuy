@@ -1,0 +1,470 @@
+﻿@model List<MatHang>
+@{
+    ViewData["Title"] = "Trang chính";
+}
+
+<div class="d-flex justify-content-between align-items-start px-3 pt-2">
+    <div style="flex: 1;">
+        <img src="~/images/products/banner1.jpg"
+             alt="Banner"
+             style="width: 100%; max-height: 450px; object-fit: cover;" />
+    </div>
+
+    <div class="ms-3 mt-2">
+        @Html.Partial("_LanguageSelector")
+    </div>
+</div>
+
+<!-- CHÀO MỪNG -->
+<div class="text-center my-4">
+    <h1 class="display-5 fw-bold">Chào mừng đến với Ocean Shop</h1>
+    <p class="lead">Khám phá thế giới mỹ phẩm chất lượng.</p>
+</div>
+
+<!-- ===== ƯU ĐÃI MÃ GIẢM GIÁ ===== -->
+<div class="row text-center mb-5">
+    <div class="col-md-4 mb-3">
+        <div class="border p-4 shadow-sm rounded bg-light h-100">
+            <h5 class="fw-bold text-danger mb-2">Mã giảm giá 30K</h5>
+            <p>Cho đơn hàng từ <strong>499.000đ</strong></p>
+            <button class="btn btn-danger w-100" onclick="copyCode('CTKM30K')">
+                <i class="bi bi-clipboard-check-fill me-1"></i> Sao chép mã: <strong>CTKM30K</strong>
+            </button>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="border p-4 shadow-sm rounded bg-light h-100">
+            <h5 class="fw-bold text-danger mb-2">Mã giảm giá 50K</h5>
+            <p>Cho đơn hàng từ <strong>699.000đ</strong></p>
+            <button class="btn btn-danger w-100" onclick="copyCode('CTKM50')">
+                <i class="bi bi-clipboard-check-fill me-1"></i> Sao chép mã: <strong>CTKM50</strong>
+            </button>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="border p-4 shadow-sm rounded bg-light h-100">
+            <h5 class="fw-bold text-danger mb-2">Mã giảm giá 100K</h5>
+            <p>Cho đơn hàng từ <strong>1.199.000đ</strong></p>
+            <button class="btn btn-danger w-100" onclick="copyCode('CTKM100K')">
+                <i class="bi bi-clipboard-check-fill me-1"></i> Sao chép mã: <strong>CTKM100K</strong>
+            </button>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        // Thiết lập thời gian đếm ngược (ví dụ: 1 giờ, 44 phút, 57 giây từ thời điểm hiện tại)
+        let countdownDate = new Date();
+        countdownDate.setHours(countdownDate.getHours() + 1); // Thêm 1 giờ
+        countdownDate.setMinutes(countdownDate.getMinutes() + 44); // Thêm 44 phút
+        countdownDate.setSeconds(countdownDate.getSeconds() + 57); // Thêm 57 giây
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = countdownDate - now;
+
+            // Tính toán giờ, phút, giây
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Hiển thị trong các ô
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+
+            // Nếu đếm ngược kết thúc
+            if (distance < 0) {
+                clearInterval(countdownInterval);
+                document.getElementById('countdown').innerHTML = "Hết giờ!";
+            }
+        }
+
+        // Cập nhật đồng hồ ngay khi tải trang
+        updateCountdown();
+
+        // Cập nhật mỗi giây
+        const countdownInterval = setInterval(updateCountdown, 1000);
+    </script>
+}
+
+<!-- ===== DANH SÁCH SẢN PHẨM ===== -->
+<div class="countdown-container mb-4">
+    <div class="countdown-row">
+        <div class="countdown-header">GIÁ TỐT <span class="lightning">⚡</span> SĂN DEAL SỐT</div>
+        <div id="countdown" class="countdown">
+            <span class="countdown-button" id="hours">00</span>
+            <span class="colon">:</span>
+            <span class="countdown-button" id="minutes">00</span>
+            <span class="colon">:</span>
+            <span class="countdown-button" id="seconds">00</span>
+        </div>
+    </div>
+</div>
+
+
+    <style>
+        .countdown-container {
+            background-color: #e3f2fd; /* Nền xanh nhạt */
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start; /* Căn trái toàn bộ container */
+        }
+
+        .countdown-header {
+            color: #1976d2; /* Màu xanh đậm giống hình */
+            font-size: 1.5rem; /* Kích thước font hợp lý */
+            font-weight: 700; /* Font đậm */
+            margin-bottom: 10px; /* Khoảng cách dưới tiêu đề */
+            text-transform: uppercase; /* Chữ in hoa giống hình */
+            display: flex;
+            align-items: center;
+            gap: 5px; /* Khoảng cách giữa chữ và ký hiệu */
+        }
+
+        .lightning {
+            color: #d32f2f; /* Màu đỏ cho ký hiệu ⚡ */
+            font-size: 1.2rem; /* Kích thước nhỏ hơn chữ */
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px; /* Tăng khoảng cách giữa các ô */
+            width: 100%; /* Đảm bảo đồng hồ chiếm toàn bộ chiều rộng */
+        }
+
+        .countdown-button {
+            background-color: #007bff; /* Màu xanh biển giống nút "Thêm vào giỏ" */
+            color: #fff; /* Chữ trắng */
+            font-size: 2rem; /* Tăng kích thước font */
+            font-weight: 700;
+            width: 80px; /* Tăng kích thước khung */
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px; /* Bo góc nhiều hơn */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Hiệu ứng bóng nổi giống button */
+            transition: transform 0.2s ease; /* Hiệu ứng khi hover */
+        }
+
+            .countdown-button:hover {
+                transform: translateY(-2px); /* Hiệu ứng nổi lên khi hover */
+                box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+            }
+
+        .colon {
+            font-size: 2rem; /* Tăng kích thước dấu ":" */
+            font-weight: 700;
+            color: #000;
+        }
+
+        
+
+        {
+            font-size: 1.2rem;
+        }
+
+        .lightning {
+            font-size: 1rem;
+        }
+
+        .countdown-button {
+            font-size: 1.5rem;
+            width: 60px;
+            height: 60px;
+        }
+
+        .colon {
+            font-size: 1.5rem;
+        }
+
+        }
+    </style>
+    
+    <h2 class="text-center fw-bold mb-4">Sản phẩm nổi bật</h2>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-3 col-sm-6 mb-4 d-flex">
+                    <div class="card shadow-sm border-0 w-100 d-flex flex-column product-card position-relative">
+                        <!-- Nhãn giảm giá -->
+                        @{
+                            decimal discountPercentage = item.GiaGoc > 0 ? ((item.GiaGoc - item.GiaBan) / item.GiaGoc * 100) : 0;
+                            if (discountPercentage > 0)
+                            {
+                                <span class="discount-label">Giảm @((int)discountPercentage)%</span>
+                            }
+                        }
+
+                        <!-- Ảnh sản phẩm -->
+                        <img src="~/images/products/@item.Hinh"
+                             class="card-img-top product-image"
+                             alt="@item.Ten" />
+
+                        <div class="card-body d-flex flex-column">
+                            <!-- Tên sản phẩm -->
+                            <h6 class="card-title fw-bold product-title" title="@item.Ten">
+                                @item.Ten
+                            </h6>
+
+                            <!-- Đang bán chạy và đánh giá sao -->
+                            <div class="d-flex align-items-center mb-2 gap-2">
+                                @if (item.IsHot)
+                                {
+                                    <small class="hot-selling">🔥 Đang bán chạy</small>
+                                }
+                                <div class="star-rating d-flex align-items-center" title="Đánh giá 4.9/5">
+                                    <span class="rating-score me-1">4.9</span>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                            </div>
+
+                            <!-- Giá và đã bán -->
+                            <div class="d-flex justify-content-between align-items-center mb-3 price-sold-row">
+                                <div>
+                                    <span class="text-danger fs-5 fw-bold">@item.GiaBan.ToString("N0") đ</span>
+                                    @if (discountPercentage > 0)
+                                    {
+                                        <span class="text-muted text-decoration-line-through ms-2">@item.GiaGoc.ToString("N0") đ</span>
+                                    }
+                                </div>
+                                <small class="text-muted sold-count">Đã bán: @item.SoLuong</small>
+                            </div>
+
+                            <!-- Giao hàng và địa chỉ -->
+                            <div class="d-flex justify-content-between align-items-center mb-4 shipping-address-row">
+                                <small class="text-success d-flex align-items-center gap-1">
+                                    <i class="fas fa-shipping-fast"></i> Giao hàng nhanh
+                                </small>
+                                <small class="text-muted d-flex align-items-center gap-1">
+                                    <i class="fas fa-map-marker-alt"></i> Miền Bắc, Miền Nam
+                                </small>
+                            </div>
+
+                            <!-- Nút thêm -->
+                          <a asp-controller="KhachHang" asp-action="ThemVaoGio" asp-route-id="@item.MaMH"
+                           class="btn btn-sm btn-outline-primary mt-auto w-100">
+                            <i class="fa fa-cart-plus"></i> Thêm vào giỏ
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <p class="text-center text-muted">Không có sản phẩm nào.</p>
+    }
+</div>
+
+<!-- Thêm Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<style>
+    .product-card {
+        border-radius: 12px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+        }
+
+    .discount-label {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        background-color: #f44336;
+        color: white;
+        padding: 4px 8px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        border-radius: 5px;
+        z-index: 10;
+        text-transform: uppercase;
+    }
+
+    .product-image {
+        height: 260px;
+        object-fit: contain;
+        padding: 12px;
+        background: #f5f5f5;
+    }
+
+    .product-title {
+        font-size: 1.1rem;
+        color: #212529;
+        line-height: 1.3;
+        height: 56px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        margin-bottom: 8px;
+    }
+
+    .hot-selling {
+        color: #d32f2f;
+        font-weight: 700;
+        font-size: 0.9rem;
+        white-space: nowrap;
+        background-color: #ffebee;
+        padding: 2px 6px;
+        border-radius: 3px;
+    }
+
+    .star-rating {
+        font-size: 0.9rem;
+        color: #fbc02d;
+        white-space: nowrap;
+    }
+
+    .rating-score {
+        font-weight: 700;
+        color: #212529;
+        margin-right: 4px;
+        font-size: 0.9rem;
+    }
+
+    .fas.fa-star,
+    .fas.fa-star-half-alt,
+    .far.fa-star {
+        margin-left: 2px;
+    }
+
+    .price-sold-row > div {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .price-sold-row span.text-danger {
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: #d32f2f !important;
+    }
+
+    .price-sold-row .text-muted {
+        font-size: 1rem;
+        text-decoration: line-through;
+        color: #a0a0a0;
+    }
+
+    .sold-count {
+        font-size: 0.9rem;
+        color: #a0a0a0;
+    }
+
+    .shipping-address-row small {
+        font-size: 0.9rem;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .btn-add-to-cart {
+        background-color: #2e7d32;
+        color: white;
+        border-radius: 6px;
+        padding: 12px 0;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: background-color 0.3s ease;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+    }
+
+        .btn-add-to-cart:hover {
+            background-color: #1b5e20;
+            color: white;
+            text-decoration: none;
+        }
+
+    
+
+    {
+        height: 200px;
+    }
+
+    .product-title {
+        font-size: 1rem;
+        height: 48px;
+        -webkit-line-clamp: 2;
+        margin-bottom: 6px;
+    }
+
+    .hot-selling {
+        font-size: 0.85rem;
+        padding: 1px 4px;
+    }
+
+    .star-rating {
+        font-size: 0.85rem;
+    }
+
+    .rating-score {
+        font-size: 0.85rem;
+    }
+
+    .price-sold-row span.text-danger {
+        font-size: 1.2rem;
+    }
+
+    .price-sold-row .text-muted {
+        font-size: 0.9rem;
+    }
+
+    .sold-count {
+        font-size: 0.85rem;
+    }
+
+    .shipping-address-row small {
+        font-size: 0.85rem;
+    }
+
+    .btn-add-to-cart {
+        font-size: 1rem;
+        padding: 10px 0;
+    }
+
+    }
+</style>
+
+
+
+
+<!-- Bạn nhớ thêm font-awesome vào layout để icon hiện đúng -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+
+<!-- ===== CSS: ĐỒNG BỘ KHUNG SẢN PHẨM ===== -->
+
+
+<!-- ===== SCRIPT: COPY MÃ GIẢM GIÁ ===== -->
+<script>
+    function copyCode(code) {
+        navigator.clipboard.writeText(code).then(function () {
+            alert("✅ Đã sao chép mã: " + code);
+        }).catch(function () {
+            alert("❌ Không thể sao chép mã. Trình duyệt của bạn không hỗ trợ.");
+        });
+    }
+</script>

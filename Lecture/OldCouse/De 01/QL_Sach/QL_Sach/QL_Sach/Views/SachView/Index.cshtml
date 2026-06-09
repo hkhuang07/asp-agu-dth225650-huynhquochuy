@@ -1,0 +1,44 @@
+﻿@model IEnumerable<QL_Sach.Models.Sach>
+
+@{
+    ViewData["Title"] = "Danh mục sách";
+}
+
+<h1 class="mb-4">Danh mục sách</h1>
+
+<div class="row">
+    @if (Model != null && Model.Any())
+    {
+        foreach (var item in Model)
+        {
+            <div class="col-md-4 mb-4 d-flex">
+                <div class="card shadow-sm w-100">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="card-title mb-0">@item.TenSach</h5>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <div class="text-center mb-3">
+                            @if (!string.IsNullOrEmpty(item.Hinh))
+                            {
+                                <img src="~/images/@item.Hinh" alt="@item.TenSach" class="img-fluid" style="max-height: 180px;" />
+                            }
+                            else
+                            {
+                                <div class="text-muted">Không có hình ảnh</div>
+                            }
+                        </div>
+                        <p><strong>Nhà xuất bản:</strong> @item.NhaXuatBan</p>
+                        <p><strong>Giá bán:</strong> @item.GiaBan.ToString("N0") đ</p>
+                        <a asp-action="Details" asp-controller="SachView" asp-route-id="@item.Id" class="btn btn-outline-primary mt-auto">Chi tiết</a>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        <div class="col-12">
+            <div class="alert alert-warning">Không có sách nào trong danh mục.</div>
+        </div>
+    }
+</div>

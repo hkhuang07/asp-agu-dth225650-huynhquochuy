@@ -1,0 +1,52 @@
+﻿@model IEnumerable<QL_Sach.Models.Sach>
+
+@{
+    ViewData["Title"] = "Danh sách sách";
+}
+
+<h1 class="mb-4">Danh sách sách</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Thêm sách mới</a>
+</p>
+
+<table class="table table-bordered table-striped align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.First().TenSach)</th>
+            <th>@Html.DisplayNameFor(model => model.First().GiaBan)</th>
+            <th>@Html.DisplayNameFor(model => model.First().MoTa)</th>
+            <th>@Html.DisplayNameFor(model => model.First().NhaXuatBan)</th>
+            <th>Thể loại</th>
+            <th>Hình ảnh</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.TenSach</td>
+                <td>@String.Format("{0:#,##0} đ", item.GiaBan)</td>
+                <td>@item.MoTa</td>
+                <td>@item.NhaXuatBan</td>
+                <td>@item.TheLoai?.Ten</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.Hinh))
+                    {
+                        <img src="~/images/@item.Hinh" width="80" height="100" style="object-fit: cover;" alt="Hình sách" />
+                    }
+                    else
+                    {
+                        <span>Không có hình</span>
+                    }
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Sửa</a>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Chi tiết</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger" onclick="return confirm('Bạn chắc chắn muốn xóa sách này?');">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

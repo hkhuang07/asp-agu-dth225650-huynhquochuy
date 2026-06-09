@@ -1,0 +1,321 @@
+﻿@using Newtonsoft.Json
+@using ShopMyPham.Models
+@{
+    var gioJson = Context.Session.GetString("shopcart");
+    int tongSoLuong = 0;
+    if (!string.IsNullOrEmpty(gioJson))
+    {
+        var gioHang = JsonConvert.DeserializeObject<List<GioHang>>(gioJson);
+        tongSoLuong = gioHang?.Sum(x => x.SoLuong) ?? 0;
+    }
+
+    var emailKhach = Context.Session.GetString("khachhang");
+}
+@{
+    ViewData["Title"] = "Tất cả sản phẩm";
+    var danhMucs = ViewBag.DanhMucs as List<ShopMyPham.Models.DanhMuc> ?? new List<ShopMyPham.Models.DanhMuc>();
+    var selectedMaDM = Context.Request.Query["maDM"].ToString();
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ShopMyPham</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ShopMyPham.styles.css" asp-append-version="true" />
+
+    <style>
+        .navbar {
+            background-color: #00BFFF;
+        }
+
+        .navbar-brand, .nav-link, .dropdown-toggle {
+            color: white !important;
+            font-weight: 500;
+        }
+
+        .navbar-brand {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        .btn-cart {
+            color: white;
+            font-weight: 500;
+            position: relative;
+        }
+
+            .btn-cart .badge {
+                position: absolute;
+                top: 0;
+                right: -10px;
+            }
+
+        .caydua-icon {
+            height: 30px;
+            width: auto;
+        }
+
+        .footer-ocean {
+            background-color: #00CFE8;
+            color: white;
+            padding: 40px 0;
+        }
+
+        .badge-ocean-a {
+            background-color: #2ecc71;
+        }
+
+        .badge-ocean-b {
+            background-color: #e74c3c;
+        }
+
+        .badge-ocean-c {
+            background-color: #f1c40f;
+        }
+
+        .badge-ocean-a,
+        .badge-ocean-b,
+        .badge-ocean-c {
+            color: white;
+            padding: 0.5em 0.75em;
+            border-radius: 0.25rem;
+            font-weight: bold;
+        }
+
+        .footer-ocean h5 {
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .footer-ocean ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .footer-ocean li {
+            margin-bottom: 0.5rem;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <!-- ✅ Navbar chỉ 1 lần duy nhất -->
+    <header>
+        
+
+        <nav class="navbar navbar-expand-lg shadow navbar-ocean">
+
+            <div class="container-fluid">
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center gap-2" asp-area="" asp-controller="Home" asp-action="Index">
+                    <img src="~/images/products/caydua.jpg" alt="Cây dừa" class="caydua-icon" />
+                    <span class="fw-bold text-white">OCEAN</span>
+                    <img src="~/images/products/caydua.jpg" alt="Cây dừa" class="caydua-icon" />
+                </a>
+
+                <!-- Nút toggle cho mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Nội dung Navbar -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <!-- Menu trái -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">Trang chính</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="GioiThieu">Giới thiệu</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                Danh mục sản phẩm
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-controller="MatHangs" asp-action="Index">Tất cả sản phẩm</a></li>
+                                <li><a class="dropdown-item" asp-controller="DanhMucs" asp-action="Index">Danh mục</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" asp-controller="MatHangs" asp-action="Index" asp-route-danhMuc="ChamSocDa">Chăm sóc da</a></li>
+                                <li><a class="dropdown-item" asp-controller="MatHangs" asp-action="Index" asp-route-danhMuc="TrangDiem">Trang điểm</a></li>
+                                <li><a class="dropdown-item" asp-controller="MatHangs" asp-action="Index" asp-route-danhMuc="NuocHoa">Nước hoa</a></li>
+                                <li><a class="dropdown-item" asp-controller="MatHangs" asp-action="Index" asp-route-danhMuc="ChamSocToc">Chăm sóc tóc</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <!-- Ô tìm kiếm đẹp hơn, icon kính lúp không bị cắt -->
+                    <form method="get" action="/MatHangs" class="d-flex align-items-center me-3" style="max-width: 400px; width: 100%;">
+                        <div class="input-group">
+                            <input type="search" name="keyword" value="@Context.Request.Query["keyword"]" class="form-control" placeholder="Tìm kiếm sản phẩm..." aria-label="Search" />
+                            <button class="btn btn-outline-light" type="submit" style="border-left: none;">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <!-- Cửa hàng -->
+                    <a class="nav-link d-flex align-items-center fw-semibold text-white fs-6" asp-controller="Home" asp-action="CuaHang">
+                        <i class="bi bi-shop me-2"></i>
+                        <span>Cửa hàng</span>
+                    </a>
+
+
+
+
+                        <!-- Yêu thích -->
+                    <a class="nav-link d-flex align-items-center fw-semibold text-white fs-6" href="/YeuThich">
+                        <i class="bi bi-heart me-2"></i>
+                        <span>Yêu thích</span>
+                    </a>
+
+                    <!-- Giỏ hàng và tài khoản -->
+                    <a asp-controller="KhachHang" asp-action="XemGioHang" class="btn position-relative text-white d-flex align-items-center">
+                        <i class="fas fa-shopping-cart fa-lg me-2"></i>
+                        <span class="fw-semibold">Giỏ hàng</span>
+                        @if (tongSoLuong > 0)
+                        {
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                @tongSoLuong
+                                <span class="visually-hidden">sản phẩm trong giỏ</span>
+                            </span>
+                        }
+                    </a>
+                    <!-- Bảo hành -->
+
+                    <a class="nav-link text-white" asp-controller="BaoHanhs" asp-action="Index">
+                        <i class="bi bi-shield-lock-fill me-1"></i> Bảo hành
+                    </a>
+
+
+
+
+                    <!-- Hỗ trợ khách hàng -->
+                    <a class="nav-link d-flex align-items-center fw-semibold text-white fs-6" asp-controller="Home" asp-action="HoTroKhachHang">
+                        <i class="bi bi-telephone-fill me-2"></i>
+                        <span>Hỗ trợ khách hàng</span>
+                    </a>
+
+
+
+
+                    <!-- Tài khoản -->
+                    @if (!string.IsNullOrEmpty(emailKhach))
+                    {
+                        <div class="d-flex align-items-center gap-3 fw-semibold text-white fs-6">
+                            <span class="d-flex align-items-center">
+                                <i class="fas fa-user me-1"></i> @emailKhach
+                            </span>
+                            <a class="text-warning text-decoration-none" asp-controller="KhachHang" asp-action="DangXuat">Đăng xuất</a>
+                        </div>
+                    }
+                    else
+                    {
+                        <a class="nav-link d-flex align-items-center fw-semibold text-white fs-6 user-icon-dropdown"
+                           href="#" role="button" id="dropdownMenuLink"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-user me-2"></i>
+                            <span>Tài khoản</span>
+                        </a>
+
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuLink">
+                            <li>
+                                <a class="dropdown-item" asp-controller="KhachHang" asp-action="DangKy">Đăng ký</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" asp-controller="KhachHang" asp-action="DangNhap">Đăng nhập</a>
+                            </li>
+                        </ul>
+                    }
+                        
+                    </div>
+                </div>
+            
+        </nav>
+        <!-- Thanh menu danh mục con nằm ngang dưới -->
+        <nav class="py-2 shadow-sm navbar-ocean">
+            <div class="container">
+                <div class="d-flex justify-content-center">
+                    <ul class="nav nav-pills">
+                        @if (danhMucs != null && danhMucs.Any())
+                        {
+                            @foreach (var dm in danhMucs)
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link text-white" href="/MatHangs?maDM=@dm.MaDM">
+                                        @dm.Ten
+                                    </a>
+                                </li>
+                            }
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+
+
+    <!-- Nội dung trang -->
+    <div class="container mt-3">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-ocean mt-5" style="background-color: #4682B4;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="d-flex align-items-center mb-2">
+                        <div class="ocean-badge">
+                            <span class="badge badge-ocean-a">O</span>
+                            <span class="badge badge-ocean-b">C</span>
+                            <span class="badge badge-ocean-c">E</span>
+                            <span class="badge badge-ocean-a">A</span>
+                            <span class="badge badge-ocean-b">N</span>
+                        </div>
+                        <h5 class="ms-2 mb-0">OCEAN – SHOP MỸ PHẨM</h5>
+                    </div>
+                    <p><strong>Địa chỉ:</strong> 18 Ung Văn Khiêm, Đông Xuyên, Long Xuyên, An Giang</p>
+                    <p><strong>Điện thoại:</strong> 1900 1962</p>
+                    <p><strong>Email:</strong> mypham@mypham.com</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>DANH MỤC SẢN PHẨM</h5>
+                    <ul>
+                        <li><a class="text-white" asp-controller="MatHangs" asp-action="Index" asp-route-danhMuc="ChamSocDa">Chăm sóc da</a></li>
+                        <li><a class="text-white" asp-controller="MatHangs" asp-action="Index" asp-route-danhMuc="TrangDiem">Trang điểm</a></li>
+                        <li><a class="text-white" asp-controller="MatHangs" asp-action="Index" asp-route-danhMuc="NuocHoa">Nước hoa</a></li>
+                        <li><a class="text-white" asp-controller="MatHangs" asp-action="Index" asp-route-danhMuc="ChamSocToc">Chăm sóc tóc</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>DỊCH VỤ KHÁCH HÀNG</h5>
+                    <ul>
+                        <li>Hướng dẫn mua hàng</li>
+                        <li>Câu hỏi thường gặp</li>
+                        <li>Liên hệ với chúng tôi</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

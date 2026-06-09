@@ -1,0 +1,47 @@
+﻿@model ShopMyPham.ViewModels.DangKyViewModel
+
+@{
+    ViewData["Title"] = "Đăng ký tài khoản";
+}
+
+<h2 class="mb-4">Đăng ký tài khoản khách hàng</h2>
+
+<form asp-action="DangKy" method="post" novalidate>
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="Ten" class="form-label">Họ tên</label>
+        <input asp-for="Ten" class="form-control" maxlength="100" placeholder="Nhập họ tên" autocomplete="name" required />
+        <span asp-validation-for="Ten" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Email" class="form-label">Email</label>
+        <input asp-for="Email" class="form-control" type="email" maxlength="50" placeholder="Nhập email" autocomplete="email" required />
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="DienThoai" class="form-label">Điện thoại</label>
+        <input asp-for="DienThoai" class="form-control" maxlength="20" placeholder="Nhập số điện thoại" autocomplete="tel" required />
+        <span asp-validation-for="DienThoai" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="MatKhau" class="form-label">Mật khẩu</label>
+        <input asp-for="MatKhau" class="form-control" type="password" maxlength="50" placeholder="Nhập mật khẩu" autocomplete="new-password" required />
+        <span asp-validation-for="MatKhau" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NhapLaiMatKhau" class="form-label">Nhập lại mật khẩu</label>
+        <input asp-for="NhapLaiMatKhau" class="form-control" type="password" maxlength="50" placeholder="Nhập lại mật khẩu" autocomplete="new-password" required />
+        <span asp-validation-for="NhapLaiMatKhau" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Đăng ký</button>
+</form>
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

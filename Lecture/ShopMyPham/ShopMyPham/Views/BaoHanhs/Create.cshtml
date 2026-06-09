@@ -1,0 +1,72 @@
+﻿
+@model ShopMyPham.Models.BaoHanhViewModel
+
+<div style="display: flex; gap: 10px; margin-bottom: 20px;">
+    <button class="btn-bh">Yêu cầu kích hoạt</button>
+    <button class="btn-bh">Yêu cầu bảo hành</button>
+    <button class="btn-bh">Tra cứu bảo hành</button>
+    <button class="btn-bh">Chính sách bảo hành</button>
+</div>
+
+<div class="alert-warning">
+    <p>
+        Mọi thắc mắc về bảo hành vui lòng liên hệ hotline <strong>1800.8115</strong> để được hỗ trợ giải đáp.
+    </p>
+</div>
+
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label for="DienThoai" class="form-label">Số điện thoại mua hàng <span class="text-danger">*</span></label>
+        <input asp-for="DienThoai" class="form-control" placeholder="Nhập số điện thoại" />
+        <span asp-validation-for="DienThoai" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="SanPham" class="form-label">Sản phẩm cần kích hoạt bảo hành <span class="text-danger">*</span></label>
+        <select asp-for="SanPham" class="form-select">
+            <option value="">Vui lòng chọn sản phẩm</option>
+            <option>Serum Dưỡng Da AHA</option>
+            <option>Sữa Rửa Mặt Tạo Bọt</option>
+            <option>Kem Dưỡng Ẩm</option>
+            <option>Mặt Nạ Ngủ</option>
+            <option>Toner Làm Sạch</option>
+            <option>Serum Vitamin C</option>
+            <option>Sữa Rửa Mặt Dịu Nhẹ</option>
+            <option>Kem Chống Nắng</option>
+        </select>
+        <span asp-validation-for="SanPham" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="Serial" class="form-label">Số Serial/ Mã đơn hàng</label>
+        <textarea asp-for="Serial" class="form-control" rows="3" placeholder="Nhập số serial, mỗi giá trị cách nhau bằng dấu phẩy (,)"></textarea>
+        <small class="form-text text-muted">
+            Lưu ý: Nếu quý khách mua nhiều hơn 1 sản phẩm, vui lòng nhập đầy đủ số serial number tương ứng
+        </small>
+        <span asp-validation-for="Serial" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="GhiChu" class="form-label">Ghi chú</label>
+        <textarea asp-for="GhiChu" class="form-control" rows="3" placeholder="Vui lòng mô tả nội dung ngắn gọn"></textarea>
+        <span asp-validation-for="GhiChu" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="MaXacNhan" class="form-label">Mã xác nhận <span class="text-danger">*</span></label>
+        <input asp-for="MaXacNhan" class="form-control" placeholder="Nhập mã xác nhận" />
+        <small class="form-text text-muted">CAPTCHA</small>
+        <span asp-validation-for="MaXacNhan" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3 form-text">
+        Nhấn “Gửi yêu cầu” đồng nghĩa việc bạn đồng ý <a href="#">Chính sách bảo hành của Ocean</a>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Gửi yêu cầu</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

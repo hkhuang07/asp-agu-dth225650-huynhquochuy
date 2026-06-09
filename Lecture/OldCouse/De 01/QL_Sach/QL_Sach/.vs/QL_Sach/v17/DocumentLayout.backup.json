@@ -1,0 +1,395 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\De 01\\QL_Sach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sachview\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sachview\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sachview\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sachview\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sach\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sach\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sachview\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sachview\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sachview\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sachview\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sachview\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sachview\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\models\\sach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\models\\sach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sach\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sach\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sach\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sach\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sach\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sach\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\controllers\\sachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\controllers\\sachcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\controllers\\sachviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\controllers\\sachviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\models\\theloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\models\\theloai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|d:\\de 01\\ql_sach\\ql_sach\\views\\sach\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29DEA5C5-4ECF-45AE-BEF3-B651EBCF2B16}|QL_Sach\\QL_Sach.csproj|solutionrelative:ql_sach\\views\\sach\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\Sach\\Edit.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Edit.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\Sach\\Edit.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T12:02:52.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\SachView\\Edit.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Edit.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\SachView\\Edit.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwBcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T12:02:16.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "QL_Sach\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "QL_Sach\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-05-26T11:59:57.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "QL_Sach\\appsettings.Development.json",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\appsettings.Development.json",
+              "RelativeToolTip": "QL_Sach\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-26T11:58:39.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\Sach\\Delete.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Delete.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\Sach\\Delete.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T11:18:16.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\SachView\\Delete.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Delete.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\SachView\\Delete.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwBcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T11:18:14.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Create.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\SachView\\Create.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Create.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\SachView\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T11:14:23.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Details.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\Sach\\Details.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Details.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\Sach\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAEwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T11:12:31.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QL_Sach\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QL_Sach\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T11:03:40.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Index.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\Sach\\Index.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Index.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\Sach\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAEwBAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T10:35:08.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\appsettings.json",
+              "RelativeDocumentMoniker": "QL_Sach\\appsettings.json",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\appsettings.json",
+              "RelativeToolTip": "QL_Sach\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-26T10:25:52.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Details.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\SachView\\Details.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Details.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\SachView\\Details.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwCEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T09:45:59.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Index.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\SachView\\Index.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\SachView\\Index.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\SachView\\Index.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwCcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T09:41:57.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SachViewController.cs",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Controllers\\SachViewController.cs",
+              "RelativeDocumentMoniker": "QL_Sach\\Controllers\\SachViewController.cs",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Controllers\\SachViewController.cs",
+              "RelativeToolTip": "QL_Sach\\Controllers\\SachViewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T09:41:30.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Create.cshtml",
+              "RelativeDocumentMoniker": "QL_Sach\\Views\\Sach\\Create.cshtml",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Views\\Sach\\Create.cshtml",
+              "RelativeToolTip": "QL_Sach\\Views\\Sach\\Create.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-26T09:38:18.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SachController.cs",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Controllers\\SachController.cs",
+              "RelativeDocumentMoniker": "QL_Sach\\Controllers\\SachController.cs",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Controllers\\SachController.cs",
+              "RelativeToolTip": "QL_Sach\\Controllers\\SachController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T09:37:20.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Models\\SeedData.cs",
+              "RelativeDocumentMoniker": "QL_Sach\\Models\\SeedData.cs",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Models\\SeedData.cs",
+              "RelativeToolTip": "QL_Sach\\Models\\SeedData.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAmwCoAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T09:33:50.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Program.cs",
+              "RelativeDocumentMoniker": "QL_Sach\\Program.cs",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Program.cs",
+              "RelativeToolTip": "QL_Sach\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T09:32:48.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sach.cs",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Models\\Sach.cs",
+              "RelativeDocumentMoniker": "QL_Sach\\Models\\Sach.cs",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Models\\Sach.cs",
+              "RelativeToolTip": "QL_Sach\\Models\\Sach.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwA4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T09:32:03.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "QL_Sach\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "QL_Sach\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T09:20:39.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TheLoai.cs",
+              "DocumentMoniker": "D:\\De 01\\QL_Sach\\QL_Sach\\Models\\TheLoai.cs",
+              "RelativeDocumentMoniker": "QL_Sach\\Models\\TheLoai.cs",
+              "ToolTip": "D:\\De 01\\QL_Sach\\QL_Sach\\Models\\TheLoai.cs",
+              "RelativeToolTip": "QL_Sach\\Models\\TheLoai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T08:03:37.07Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

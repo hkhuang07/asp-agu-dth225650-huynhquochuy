@@ -1,0 +1,49 @@
+﻿@model QL_Sach.Models.TheLoai
+
+@{
+    ViewData["Title"] = "Chi tiết thể loại";
+}
+
+<h1>Chi tiết thể loại: @Model.Ten</h1>
+<hr />
+
+<h3>Danh sách sách thuộc thể loại này</h3>
+
+<div class="row">
+    @if (Model.Sach != null && Model.Sach.Any())
+    {
+        foreach (var item in Model.Sach)
+        {
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="card-title mb-0">@item.TenSach</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="text-center mb-2">
+                            @if (!string.IsNullOrEmpty(item.Hinh))
+                            {
+                                <img src="~/images/@item.Hinh" alt="@item.TenSach" class="img-fluid" style="max-height: 200px;" />
+                            }
+                            else
+                            {
+                                <div class="text-muted">Không có hình ảnh</div>
+                            }
+                        </div>
+                        <p><strong>Nhà xuất bản:</strong> @item.NhaXuatBan</p>
+                        <p><strong>Giá bán:</strong> @item.GiaBan.ToString("N0") đ</p>
+                        <a asp-action="Details" asp-controller="SachView" asp-route-id="@item.Id" class="btn btn-outline-primary">Xem chi tiết</a>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        <div class="alert alert-warning">Không có sách nào thuộc thể loại này.</div>
+    }
+</div>
+
+<div>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách thể loại</a>
+</div>
